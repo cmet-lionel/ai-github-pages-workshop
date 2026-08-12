@@ -1,6 +1,6 @@
 # CMET AI + GitHub Pages Workshop
 ## Facilitator Guide — Lionel Mosley
-### Thursday, September 25, 2026 | 6:00 PM – 8:00 PM EST
+### Thursday, September 24, 2026 | 6:00 PM – 8:00 PM EST
 ### Hosted by Lift Orlando | Orlando, FL
 
 ---
